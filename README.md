@@ -17,13 +17,13 @@ Terraform building block helping with management of Azure DevOps project and rel
 
 The following requirements are needed by this module:
 
-- <a name="requirement_azuredevops"></a> [azuredevops](#requirement\_azuredevops) (>= 1.11.0)
+- <a name="requirement_azuredevops"></a> [azuredevops](#requirement\_azuredevops) (1.16.0)
 
 ## Providers
 
 The following providers are used by this module:
 
-- <a name="provider_azuredevops"></a> [azuredevops](#provider\_azuredevops) (>= 1.11.0)
+- <a name="provider_azuredevops"></a> [azuredevops](#provider\_azuredevops) (1.16.0)
 
 ## Required Inputs
 
@@ -166,10 +166,10 @@ Description: The tags applied to the Azure DevOps project.
 
 The following resources are used by this module:
 
-- [azuredevops_project.this](https://registry.terraform.io/providers/microsoft/azuredevops/latest/docs/resources/project) (resource)
-- [azuredevops_project_features.this](https://registry.terraform.io/providers/microsoft/azuredevops/latest/docs/resources/project_features) (resource)
-- [azuredevops_project_pipeline_settings.this](https://registry.terraform.io/providers/microsoft/azuredevops/latest/docs/resources/project_pipeline_settings) (resource)
-- [azuredevops_project_tags.this](https://registry.terraform.io/providers/microsoft/azuredevops/latest/docs/resources/project_tags) (resource)
+- [azuredevops_project.this](https://registry.terraform.io/providers/microsoft/azuredevops/1.16.0/docs/resources/project) (resource)
+- [azuredevops_project_features.this](https://registry.terraform.io/providers/microsoft/azuredevops/1.16.0/docs/resources/project_features) (resource)
+- [azuredevops_project_pipeline_settings.this](https://registry.terraform.io/providers/microsoft/azuredevops/1.16.0/docs/resources/project_pipeline_settings) (resource)
+- [azuredevops_project_tags.this](https://registry.terraform.io/providers/microsoft/azuredevops/1.16.0/docs/resources/project_tags) (resource)
 
 ## Usage
 
